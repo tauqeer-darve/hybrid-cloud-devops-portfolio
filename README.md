@@ -4,7 +4,7 @@ Hands-on Linux, AWS, Infrastructure as Code (Terraform & Ansible), Observability
 
 ## Architecture & Execution Model
 - **Control & Local Node:** Ubuntu Linux (Multipass VMs / Docker Compose)
-- **Ephemeral Cloud Layer:** AWS (IAM OIDC, VPC, EC2, S3, Lambda, SQS, CloudWatch) — provisioned via IaC and destroyed after every test session
+- **Ephemeral Cloud Layer:** AWS (IAM OIDC, VPC, EC2, S3, Lambda, SQS, CloudWatch) - provisioned via IaC and destroyed after every test session
 
 ## 15-Project Roadmap
 
