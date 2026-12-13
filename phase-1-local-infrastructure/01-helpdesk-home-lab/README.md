@@ -7,7 +7,7 @@ A local Linux VM for practising basic IT support: networking checks, services an
 
 ## Setup
 1. Install Multipass on Windows.
-2. Create the VM: `multipass launch 26.04 --name primary --cpus 2 --memory 2G --disk 5G`
+2. Create the VM: `multipass launch 26.04 --name primary --cpus 2 --memory 2G --disk 10G`
 3. Open a shell: `multipass shell primary`
 4. Install Tailscale in the VM and confirm it with `tailscale status`.
 5. Clone the repo: `git clone https://github.com/tauqeer-darve/hybrid-cloud-devops-portfolio.git`
