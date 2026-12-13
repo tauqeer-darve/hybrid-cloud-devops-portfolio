@@ -1,0 +1,7 @@
+[Unit]
+Description=Print server summary (Project 04 demo)
+
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/home/ubuntu/hybrid-cloud-devops-portfolio/phase-1-local-infrastructure/02-linux-admin-toolkit/server-info.sh
